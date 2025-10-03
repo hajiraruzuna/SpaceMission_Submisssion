@@ -1,0 +1,4 @@
+Learning Goals:
+Learn how to setup dev environment
+understanding git and github
+To run the node.js program
